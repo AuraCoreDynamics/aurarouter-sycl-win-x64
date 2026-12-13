@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aurarouter-sycl-win-x64"
+version = "0.5.13171"
+authors = [{ name = "Steven Siebert", email = "info@auracoredynamics.com" }]
+description = "Intel SYCL (oneAPI) Windows x64 backend for AuraRouter"
+readme = "README.md"
+requires-python = ">=3.12"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+aurarouter_sycl_win_x64 = ["bin/**/*"]
+
